@@ -12,9 +12,9 @@ Wikian 是一款桌面版 Obsidian 插件。它连接本机的 Codex CLI 或 Cla
 - **定稿和维护**：在侧栏处理定稿并维护知识库。
 
 
-## 下载首个稳定版 0.3.29
+## 下载稳定版 0.3.30
 
-[下载安装包](https://github.com/hypderrick/wikian/releases/download/v0.3.29/Wikian-0.3.29.zip) · [SHA-256 校验文件](https://github.com/hypderrick/wikian/releases/download/v0.3.29/SHA256SUMS.txt)
+[下载安装包](https://github.com/hypderrick/wikian/releases/download/v0.3.30/Wikian-0.3.30.zip) · [SHA-256 校验文件](https://github.com/hypderrick/wikian/releases/download/v0.3.30/SHA256SUMS.txt)
 
 ## 安装
 
@@ -29,7 +29,9 @@ Wikian 是一款桌面版 Obsidian 插件。它连接本机的 Codex CLI 或 Cla
 
 ## 升级
 
-关闭 Obsidian 后，用新版安装包覆盖 `wikian` 目录内的 `main.js`、`manifest.json` 和 `styles.css`，保留原有设置与历史对话。
+已安装 0.3.29 正式版的用户可在 Wikian 设置中点击「检查核心更新」，下载后完全退出并重启 Obsidian。打开「整理」时会使用新版管理核心。
+
+手动更新时，关闭 Obsidian，用新版安装包覆盖 `wikian` 目录内的 `main.js`、`manifest.json` 和 `styles.css`，保留 `data.json` 和插件目录其他文件。已初始化的知识库会自动升级接入记录，包括已经删除库外备份的库，无需重新初始化。
 
 ## 版权与使用
 
